@@ -1,0 +1,571 @@
+{
+  "format": "maps3d-project",
+  "configVersion": 6,
+  "savedAt": "2026-12-03T20:02:34.489Z",
+  "trackOmitted": false,
+  "params": {
+    "areaSelected": {
+      "ne": {
+        "lat": 39.84161,
+        "lng": 34.83768
+      },
+      "sw": {
+        "lat": 39.8079,
+        "lng": 34.78703
+      },
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.80812,
+              39.84161
+            ],
+            [
+              34.82604,
+              39.83824
+            ],
+            [
+              34.82635,
+              39.83231
+            ],
+            [
+              34.83768,
+              39.8317
+            ],
+            [
+              34.8361,
+              39.82128
+            ],
+            [
+              34.82759,
+              39.81801
+            ],
+            [
+              34.82696,
+              39.81335
+            ],
+            [
+              34.8047,
+              39.80967
+            ],
+            [
+              34.79292,
+              39.8079
+            ],
+            [
+              34.78703,
+              39.81717
+            ],
+            [
+              34.79183,
+              39.82553
+            ],
+            [
+              34.80042,
+              39.83178
+            ],
+            [
+              34.80812,
+              39.84161
+            ]
+          ]
+        ]
+      },
+      "shapeType": "polygon"
+    },
+    "imagerySelected": "satlas-superes-2023",
+    "groundMaterialMode": "imagery",
+    "groundColor": "#F5F0EF",
+    "terrainColorMode": "solid",
+    "elevationLayers": [
+      {
+        "color": "#4ade80",
+        "heightPercent": 40
+      },
+      {
+        "color": "#9ca3af",
+        "heightPercent": 75
+      },
+      {
+        "color": "#ffffff",
+        "heightPercent": 100
+      }
+    ],
+    "buildings": {
+      "show": true,
+      "source": "auto",
+      "details": true,
+      "extrudedHeightExaggerationRatio": 1.1,
+      "heightRandomnessPercent": 0,
+      "heightSource": "auto",
+      "fillLod2Gaps": true,
+      "color": "#F1ECE1",
+      "minHeight": 0.1,
+      "maxHeight": 74,
+      "offset": 0,
+      "hideSmallBuildings": false,
+      "minWidthM": null,
+      "minAreaM2": null,
+      "keepTallerThanM": 50,
+      "edgeRendering": true,
+      "edgeWidth": 200,
+      "placement": "raised",
+      "carveDepth": 2,
+      "labels": true,
+      "labelsAll": false
+    },
+    "roads": {
+      "show": true,
+      "color": "#B0B4C0",
+      "widthScale": 1,
+      "widthAuto": true,
+      "extrudedHeight": 3,
+      "renderMode": "surface",
+      "offset": 0.02,
+      "placement": "raised",
+      "carveDepth": null,
+      "showFeature": null,
+      "allRoads": false,
+      "groups": {
+        "arterial": {
+          "enabled": true,
+          "width": 10,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "collector": {
+          "enabled": true,
+          "width": 6,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "local": {
+          "enabled": true,
+          "width": 4,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "service": {
+          "enabled": true,
+          "width": 2,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "paths": {
+          "enabled": true,
+          "width": 1,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "rail": {
+          "enabled": false,
+          "width": 3,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "ferry": {
+          "enabled": false,
+          "width": 3,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "tunnel": {
+          "enabled": false,
+          "width": 4,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "bridge": {
+          "enabled": true,
+          "width": 6,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "sidewalk": {
+          "enabled": false,
+          "width": 1,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "crosswalk": {
+          "enabled": false,
+          "width": 1,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        },
+        "parking": {
+          "enabled": false,
+          "width": 2,
+          "color": "#B0B4C0",
+          "renderMode": "surface",
+          "extrudedHeight": 3
+        }
+      }
+    },
+    "water": {
+      "show": true,
+      "color": "#98DCFF",
+      "extrudedHeight": 1,
+      "opacity": 0.7,
+      "renderMode": "surface",
+      "offset": 0.02,
+      "placement": "raised",
+      "carveDepth": null,
+      "showFeature": null,
+      "flatten": "off",
+      "hideSmallBodies": true,
+      "minWidthM": null,
+      "minAreaM2": null,
+      "groups": {
+        "ocean": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "lakes": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "rivers": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "streams": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "canals": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "ditches": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "reservoirs": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "ponds": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "pools": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        },
+        "other": {
+          "enabled": true,
+          "width": null,
+          "color": null,
+          "renderMode": null,
+          "extrudedHeight": null,
+          "placement": null,
+          "carveDepth": null
+        }
+      }
+    },
+    "landCover": {
+      "show": true,
+      "extrudedHeight": 16,
+      "opacity": 0,
+      "renderMode": "extruded",
+      "offset": 0.02,
+      "minUrbanAreaM2": null,
+      "urbanPads": false,
+      "categories": {
+        "WOOD": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "GRASS": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "FARMLAND": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "WETLAND": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "SAND": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "ICE": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "ROCK": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        },
+        "URBAN": {
+          "height": 16,
+          "enabled": true,
+          "color": null,
+          "renderMode": null,
+          "placement": "raised",
+          "carveDepth": null,
+          "showFeature": null
+        }
+      }
+    },
+    "parcels": {
+      "show": false,
+      "color": "#646464",
+      "labels": true,
+      "labelsAll": false,
+      "renderMode": "line",
+      "width": null,
+      "extrudedHeight": null,
+      "placement": "raised",
+      "carveDepth": null,
+      "offset": 0.1,
+      "labels3d": false,
+      "labelStroke": null
+    },
+    "contour": {
+      "show": false,
+      "interval": null,
+      "color": "#8b6f47",
+      "renderMode": "line",
+      "width": null,
+      "extrudedHeight": null,
+      "labels": false,
+      "labels2d": true,
+      "placement": "raised",
+      "carveDepth": null,
+      "offset": 0.1
+    },
+    "trees": {
+      "show": true,
+      "color": "#4a7c3a",
+      "scale": 0.9,
+      "style": "classic",
+      "sources": {
+        "chm": true,
+        "osm": true,
+        "fill": false
+      },
+      "density": 0.005,
+      "clearanceM": 4,
+      "offset": 0
+    },
+    "sideTexture": "dirt",
+    "sideColor": "#F5F0EF",
+    "sideMaterial": "color",
+    "printing": {
+      "base": 20,
+      "baseMm": 2,
+      "largestSideScaling": {
+        "enabled": false,
+        "targetSize": 250
+      },
+      "straightenNorth": null,
+      "zMode": "exaggeration",
+      "targetModelHeightMm": 17,
+      "plateSize": 220,
+      "splitting": {
+        "mode": "none",
+        "autoFit": true,
+        "columns": 2,
+        "rows": 2
+      }
+    },
+    "printFrame": {
+      "baseElevation": null,
+      "frameCenter": null,
+      "fixedScale": null
+    },
+    "exportCrs": "UTM",
+    "exportUnit": "m",
+    "exportAbsoluteCoordinates": false,
+    "elevationDataset": "gem15",
+    "elevationVerticalResolution": null,
+    "elevationExaggeration": 1,
+    "reliefAuto": true,
+    "wireframe": false,
+    "gridOverlay": {
+      "visible": true
+    },
+    "planGrid": {
+      "visible": false
+    },
+    "section": {
+      "line": null,
+      "depthM": 40,
+      "display": {
+        "dimensions": true,
+        "streetNames": true,
+        "floorLines": true,
+        "terrainBehind": true
+      }
+    },
+    "sun": {
+      "shadows": false,
+      "azimuthDeg": 134,
+      "elevationDeg": 46,
+      "timeHours": null,
+      "date": null
+    },
+    "renderingPreset": null,
+    "palette": "topographic",
+    "elevationZoom": 12,
+    "textureZoom": 15,
+    "markers": [],
+    "featureEdits": [],
+    "markers3d": {
+      "show": true,
+      "items": []
+    },
+    "models": {
+      "show": true,
+      "items": [
+        {
+          "id": "model-1796327790738",
+          "label": "Meshy_AI_Modern_Apartment_Buil_1101145825_texture",
+          "coordinates": [
+            34.818367,
+            39.8365388
+          ],
+          "model": {
+            "asset": "sha256:1de302f30fc731c5b8fe63dde1af2e793c7ae12b532616b4be713dd58fd73d60",
+            "name": "Meshy_AI_Modern_Apartment_Buil_1101145825_texture.glb"
+          },
+          "modelSize": [
+            1.8989629745483398,
+            1.1559339761734009,
+            1.0160449743270874
+          ],
+          "width": 1.8989629745483398,
+          "height": 1.1559339761734009,
+          "depth": 1.0160449743270874,
+          "rotationY": 225,
+          "seat": "custom",
+          "placement": "raised",
+          "carveDepth": 6.93967144441343,
+          "socketOnly": false,
+          "verticalOffset": 18.7
+        }
+      ]
+    },
+    "shapes": {
+      "show": true,
+      "items": []
+    },
+    "tracks": [],
+    "tracksShow": true,
+    "frame": {
+      "enabled": false,
+      "style": "rounded",
+      "color": "#C8A96A",
+      "thickness": 3,
+      "fuseToModel": true,
+      "clearance": 0.3,
+      "height": 5,
+      "title": "",
+      "subtitle": "",
+      "font": "montserrat",
+      "customFontName": "",
+      "textColor": "#222222",
+      "textEdge": "bottom",
+      "textSize": 6,
+      "textHeight": 0.8,
+      "textPlacement": "raised"
+    }
+  }
+}
